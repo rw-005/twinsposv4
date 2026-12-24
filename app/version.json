@@ -1,7 +1,7 @@
 {
- "code": 124,
- "name": "1.124",
- "notes": "Layar sukses setelah bayar gaya baru, update langsung dari dalam aplikasi, semua menu tampil penuh, Tutup Kasir dan Keluar Kasir.",
+ "code": 123,
+ "name": "1.123",
+ "notes": "Update langsung dari dalam aplikasi (tombol Download), tampilan baru Daftar Order, Pesanan & DP, layar bayar, semua menu penuh, Tutup Kasir dan Keluar Kasir.",
  "apk": "twinspos.apk",
  "exe": "https://drive.google.com/file/d/1IOnTuspajwxLEp_PaZjQ7mJgyj8FZqHD/view?usp=drive_link",
  "exeName": "1.0.0.3"
