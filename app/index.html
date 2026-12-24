@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Download TWINS POS</title>
+<style>body{font-family:system-ui,sans-serif;background:#f3f5fb;color:#0b1630;margin:0;display:grid;place-items:center;min-height:100vh;padding:16px;box-sizing:border-box}
+.c{background:#fff;border-radius:20px;padding:26px;max-width:420px;width:100%;box-shadow:0 8px 30px rgba(20,40,100,.12);text-align:center}
+h1{margin:0 0 4px;font-size:24px}p{color:#5b6785;margin:6px 0 18px}small{display:block;margin-top:14px;color:#5b6785}
+a.b{display:block;margin:10px 0;padding:15px;border-radius:14px;background:#2457f5;color:#fff;font-weight:700;text-decoration:none}a.b.o{background:#eef2ff;color:#2457f5}</style></head>
+<body><div class="c"><h1>TWINS POS</h1><p id="v">Memuat versi terbaru…</p>
+<a class="b" href="https://s.twinspos.web.id/twinspos.apk">Download APK Android</a>
+<a class="b o" id="exe" href="#" style="display:none">Download Windows</a>
+<a class="b o" href="https://s.twinspos.web.id/">Halaman download lengkap</a>
+<small>Jika muncul "Aplikasi tidak terpasang", hapus (uninstall) aplikasi lama sekali, lalu pasang lagi. Pastikan data sudah tersinkron.</small></div>
+<script>fetch('version.json?t='+Date.now()).then(r=>r.json()).then(v=>{document.getElementById('v').textContent='Versi terbaru: '+v.name+(v.notes?' · '+v.notes:'');if(v.exe){var e=document.getElementById('exe');e.href=v.exe;e.style.display='block'}}).catch(function(){document.getElementById('v').textContent=''})</script></body></html>
